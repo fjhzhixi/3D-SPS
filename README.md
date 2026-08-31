@@ -1,3 +1,5 @@
+
+
 # 3D-SPS
 Code for our CVPR 2022 Oral paper "3D-SPS: Single-Stage 3D Visual Grounding via Referred Point Progressive Selection".
 
@@ -75,7 +77,7 @@ python batch_load_scannet_data.py
 
     d. Extract the ENet features:
     ```shell
-    python script/compute_multiview_features.py
+    python scripts/compute_multiview_features.py
     ```
 
     e. Project ENet features from ScanNet frames to point clouds; you need ~36GB to store the generated HDF5 database:
